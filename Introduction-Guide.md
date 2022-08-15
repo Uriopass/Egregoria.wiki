@@ -1,5 +1,9 @@
 # Welcome to the Egregoria introduction guide!
 
+## Moving
+
+To move the camera, hold right click on the map and move the mouse.
+
 ## Building roads
 
 Select the road tool on the right to build different kinds of roads.
